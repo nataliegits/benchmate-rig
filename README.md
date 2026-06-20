@@ -85,7 +85,20 @@ required for the on-Pico scripts above.
 - Sodium dithionite: gloves, ventilation, keep dry, never mix with acid, make
   fresh dilute solutions. Vitamin C is a gentler, food-grade alternative.
 
+## First real result
+
+Driving alamarBlue blue→pink with a chemical reductant, read live by the rig:
+
+![alamarBlue reduction curve](results/alamarblue_real_run.png)
+
+The red/blue ratio rose from **0.71 (blue / oxidized)** to **0.94 (pink / reduced)**
+over ~5 minutes — a clean reduction curve measured entirely on the $60 build.
+Raw data: [`results/alamarblue_run.csv`](results/alamarblue_run.csv). Those two
+values are the calibration points (`BENCHMATE_DEAD_INDEX = 0.71`,
+`BENCHMATE_LIVE_INDEX = 0.94`).
+
 ## Status
 
-Sensor ✅ · pump ✅ · combined read-and-pump ✅. Next: calibrate on alamarBlue,
-then wire `host/` to Benchmate so hypotheses drive real measurements.
+Sensor ✅ · pump ✅ · combined read-and-pump ✅ · first alamarBlue run ✅. Next:
+scale to a 6-well plate for dose-response curves, then wire `host/` to Benchmate
+so hypotheses drive real measurements.
